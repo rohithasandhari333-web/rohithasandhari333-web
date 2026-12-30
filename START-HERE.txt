@@ -1,0 +1,27 @@
+ROHITHA - ALL FILES AND DETAILS
+
+A) UPDATE YOUR PROFILE
+1. Open: https://github.com/rohithasandhari333-web/rohithasandhari333-web
+2. Click Add file > Upload files.
+3. Open the folder "1-upload-to-profile", press Ctrl+A, drag all files to the page.
+4. Click Commit changes.
+5. Open https://github.com/rohithasandhari333-web and press Ctrl+F5.
+
+B) PROFILE DETAILS (Settings > Public profile)
+Name: Rohitha Sandhari
+Bio: DevOps & Cloud · Python Developer | Final-year B.Tech ECE | AWS, Docker, Kubernetes, Terraform | Open to DevOps roles
+Location: Tirupati, Andhra Pradesh, India
+Website: https://linkedin.com/in/rohitha-sandhari-291396306
+Time zone: (GMT+05:30) Chennai / Kolkata
+
+C) PINS (Customize your pins)
+workflow.yaml, spark_2027_month-1, te-5th_and_6th_batch_assignments, python_test_2
+Add SnapVault after you make it public.
+
+D) FIX THE workflow.yaml REPOSITORY
+1. Replace .github/workflows/cd.yml with the file in "2-workflow-fix".
+2. Delete .github/workflows/main.yml.
+
+E) SAFETY
+- Terminate any EC2 instance you no longer need (region ap-south-1).
+- Never upload your .aws folder, keys, .env or .tfstate files.
